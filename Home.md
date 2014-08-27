@@ -1,16 +1,16 @@
 # Source Control
-1. Git
-2. SVN
+1.      Git
+2.      SVN
 
 # Language
-1. php
-2. Java
-3. python
-4. shell
+1.      php
+2.      Java
+3.      Python
+4.      Shell
 
 # Framework
-1. Laravel
-2. Spring
+1.      Laravel
+2.      Spring
 
 # Api
 1. 	Apiari.io
@@ -57,10 +57,22 @@
 1.	logstash
 2.	heka
 	
-# server
+# Server
 1.      apache
 2.      tomcat
 3.      jetty
+
+# Configuration Management
+1.      Puppet
+2.      Ansible
+3.      Chef
+
+# Virtual Servers
+1.      Docker
+2.      Vagrant
+
+# Business Analytics
+1.      Tableau
 	
 # backend server for async task
 # database servers
