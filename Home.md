@@ -74,6 +74,9 @@
 1.      Docker
 2.      Vagrant
 
+# Virtual Server Management
+1.      Shipyard
+
 # Business Analytics
 1.      Tableau
 	
