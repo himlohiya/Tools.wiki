@@ -30,7 +30,7 @@
 # Load balancer
 1.	nginx
 
-3 Event Processing
+# Event Processing
 1.	reactor
 
 # Event Metrics
