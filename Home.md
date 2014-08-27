@@ -67,6 +67,9 @@
 2.      Ansible
 3.      Chef
 
+# Build and Testing
+1.      Jenkins
+
 # Virtual Servers
 1.      Docker
 2.      Vagrant
