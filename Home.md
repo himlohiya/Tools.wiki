@@ -18,9 +18,10 @@
 3. 	http://tyk.io/
 
 # Online Analytics
-1.	keen.io
-2.	Chartbeat
-3.	joo.la
+1.      segment.io
+2.	keen.io
+3.	Chartbeat
+4.	joo.la
 
 # Internal Events Data Collection
 1.	graphite
