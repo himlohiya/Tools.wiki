@@ -27,8 +27,7 @@
 1.	graphite
 2.	elastic search
 3.	innodb
-4.	statsD
-5.      mongo
+4.      mongo
 
 # Internal Web Analytics
 1.	Kibana
@@ -90,6 +89,24 @@
 
 # Time For Api Call Service Level
 1.     Zipkin
-	
+
+#  Latest Logs grep
+1.     Supergrep++ 
+
+# Centralize Log File
+1.     rsync
+
+# Production Server Analytics
+1.     Liberato
+2.     Ganglia
+3.     StatsD
+
+# Graphite UI
+
+# Nagios UI
+1. Nagdash
+2. Nagios Herald 
+
+
 # backend server for async task
 # database servers
