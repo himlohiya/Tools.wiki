@@ -21,6 +21,7 @@
 # Monitoring
 1.	sentry
 2.	nagios
+3.      sensu
 
 # Queues
 1.	Gearman
