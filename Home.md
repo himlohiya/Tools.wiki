@@ -14,7 +14,7 @@
 3.	innodb
 4.	statsD
 
-Web Analytics
+# Web Analytics
 1.	Kibana
 2.	Graphana
 
@@ -27,17 +27,16 @@ Web Analytics
 2.	rabitmq
 
 
-Load balancer
-	nginx
+# Load balancer
+1.	nginx
 
-Event Processing
-	reactor
+3 Event Processing
+1.	reactor
 
-Event Metrics
-	logstash
-	heka
+# Event Metrics
+1.	logstash
+2.	heka
 	
 	
-
-backend server for async task
-database servers
+# backend server for async task
+# database servers
