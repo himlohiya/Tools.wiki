@@ -71,6 +71,10 @@
 # Build and Testing
 1.      Jenkins
 
+Test Suite
+1.      phpUnit
+2.      JUnit
+
 # Virtual Servers
 1.      Docker
 2.      Vagrant
@@ -80,6 +84,9 @@
 
 # Business Analytics
 1.      Tableau
+
+# Load Testing
+1.      Jmeter
 	
 # backend server for async task
 # database servers
