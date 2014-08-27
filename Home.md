@@ -88,7 +88,7 @@
 # Load Testing
 1.      Jmeter
 
-# Production Time For Api Call Service Level
+# Time For Api Call Service Level
 1.     Zipkin
 	
 # backend server for async task
