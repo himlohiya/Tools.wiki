@@ -102,16 +102,16 @@
 3.     StatsD
 
 # Dashboards UI
-1.     Graphana
-2.     GDash
-3.     Graph Explorer
-4.     Dashing
-5.     Descartes
-6.     Graphiti
-7.     Tasseo
-8.     Graphene
-9      Cubism.js
-10.    Giraffe
+*      Graphana
+*      GDash
+*      Graph Explorer
+*      Dashing
+*      Descartes
+*      Graphiti
+*      Tasseo
+*      Graphene
+*      Cubism.js
+*      Giraffe
 
 # Nagios UI
 1. Nagdash
