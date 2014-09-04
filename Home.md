@@ -35,7 +35,7 @@
 
 # Monitoring
 1.	sentry
-2.	Nagios/Cacti
+2.	Nagios
 3.      sensu
 4.      Ichinga
 5.      Zenoss
@@ -127,8 +127,9 @@
 *      Giraffe
 
 # Nagios UI
-1. Nagdash
-2. Nagios Herald 
+1. Cacti
+2. Nagdash
+3. Nagios Herald 
 
 
 # backend server for async task
