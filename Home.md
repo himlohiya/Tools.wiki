@@ -35,9 +35,15 @@
 
 # Monitoring
 1.	sentry
-2.	nagios
+2.	Nagios/Cacti
 3.      sensu
 4.      Ichinga
+5.      Zenoss
+6.      [Zabbix (Free - Open Source)](http://www.zabbix.com/)
+7.      TraceView or New Relic (lesser expensive) (non-open-source)
+8.      AppDynamics (non-open-source)
+9.      dynaTrace (expensive) (non-open-source)
+
 
 # Queues
 1.	sqs
