@@ -41,7 +41,7 @@
 5.      Zenoss
 6.      [Zabbix (Free) (Open Source)](http://www.zabbix.com/)
 7.      TraceView or New Relic (lesser expensive) (non-open-source)
-8.      AppDynamics (non-open-source)
+8.      AppDynamics (lesser expensive) (non-open-source)
 9.      dynaTrace (expensive) (non-open-source)
 
 # Nagios Plugins
