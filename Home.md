@@ -50,7 +50,7 @@
 3. Basic app monitoring - check_http (using the response checking) plugin 
 4. Is our app downloadable? - a custom perl script using the nagios plugin library 
 5. DynamoDB throughput - a custom ruby script 
-6. Health of our app - a custom ruby script using selenium and some other bits and pieces 
+6. Health of app - custom ruby script using selenium and some other pieces 
  
 # Queues
 1.	sqs
