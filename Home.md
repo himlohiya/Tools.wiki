@@ -16,6 +16,7 @@
 1. 	Apiari.io
 2. 	https://www.runscope.com
 3. 	http://tyk.io/
+4.      [kimonolabs](https://www.kimonolabs.com/)
 
 # Online Analytics
 1.      segment.io
