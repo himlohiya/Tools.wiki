@@ -98,6 +98,9 @@
 # Business Analytics
 1.      Tableau
 
+# Api Testing
+1.      https://github.com/jayway/rest-assured
+
 # Load Testing
 1.      Jmeter
 
