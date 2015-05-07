@@ -100,6 +100,8 @@
 
 # Api Testing
 1.      https://github.com/jayway/rest-assured
+2.      https://addons.mozilla.org/en-US/firefox/addon/restclient/
+3.      https://www.getpostman.com/
 
 # Load Testing
 1.      Jmeter
